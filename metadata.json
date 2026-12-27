@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard",
+  "description": "A beginner-friendly fake email and phishing checker powered by server-side Gemini analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
